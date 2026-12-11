@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 124" role="img" aria-labelledby="t">
+  <title id="t">Milan Kapsalon — walk-in, Vestdijk 50, Eindhoven</title>
+  <!-- Original wordmark, drawn as geometry (no font dependency). The "i" is a hydraulic barber chair:
+       seat = the dot (Ultramarijn), column = the stem, round base = the foot. -->
+  <g fill="#14151B" fill-rule="evenodd">
+    <!-- M -->
+    <path d="M10 92V20h18l16 38 16-38h18v72H62V50L49 80H39L26 50v42z"/>
+    <!-- i = chair: column + pump collar + base -->
+    <rect x="89" y="46" width="10" height="38" rx="2"/>
+    <rect x="86" y="62" width="16" height="5" rx="2"/>
+    <ellipse cx="94" cy="89" rx="14" ry="4.5"/>
+    <!-- L -->
+    <path d="M118 20h16v56h38v16h-54z"/>
+    <!-- A -->
+    <path d="M178 92l27-72h20l27 72h-17l-5-14h-30l-5 14zM205 64h20l-10-28z"/>
+    <!-- N -->
+    <path d="M260 92V20h16l36 46V20h16v72h-16l-36-46v46z"/>
+  </g>
+  <!-- seat (the dot of the i) -->
+  <rect x="83" y="24" width="22" height="14" rx="5" fill="#2B2BD9"/>
+  <rect x="86" y="38" width="16" height="5" rx="1.5" fill="#2B2BD9"/>
+  <!-- tagline -->
+  <text x="10" y="114" font-family="'B612 Mono', ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="2.1" fill="#4C5161">KAPSALON · WALK IN · VESTDIJK 50</text>
+</svg>

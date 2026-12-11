@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kapsalon-milan-eindhoven.krasnovaanastasiia.workers.dev/sitemap.xml
